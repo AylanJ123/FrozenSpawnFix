@@ -1,0 +1,16 @@
+{
+  "type": "Code",
+  "TextureSize": 32,
+  "IconPath": "modicon.png",
+  "modid": "frozenspawnfix",
+  "name": "Frozen Spawn Fix",
+  "authors": [
+    "AylanJ123"
+  ],
+  "description": "Fixes frozen spawn positions caused by removing mods that set them with infinite uses",
+  "version": "1.0.0",
+  "dependencies": {},
+  "Side": "Server",
+  "RequiredOnClient": false,
+  "RequiredOnServer": true
+}

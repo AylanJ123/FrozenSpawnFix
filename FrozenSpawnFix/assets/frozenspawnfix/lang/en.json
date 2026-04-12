@@ -1,0 +1,3 @@
+{
+  "unfrozen-pos-message": "<strong>Frozen Spawn Fix Assistant:</strong> Hi {PLY_NAME}. This server allows {TMPG_USES} temporal gear uses, but your current respawn point had unlimited uses. To comply with server rules, it has been removed. Sorry about that! If you believe this is a mistake, please contact the server owner."
+}
