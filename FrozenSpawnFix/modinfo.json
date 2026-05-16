@@ -8,7 +8,7 @@
     "AylanJ123"
   ],
   "description": "Fixes frozen spawn positions caused by removing mods that set them with infinite uses",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "dependencies": {},
   "Side": "Server",
   "RequiredOnClient": false,
